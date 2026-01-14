@@ -1,2 +1,3 @@
 # Erachain
 Erachain
+ERA
